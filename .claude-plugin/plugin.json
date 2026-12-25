@@ -1,0 +1,12 @@
+{
+  "name": "typescript-conventions",
+  "description": "TypeScript conventions as a skill: strict: true, never any, discriminated unions, Result types over throw, satisfies over as, as const over enum.",
+  "author": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "homepage": "https://github.com/HermeticOrmus/typescript-conventions-skills",
+  "repository": "https://github.com/HermeticOrmus/typescript-conventions-skills",
+  "license": "MIT",
+  "keywords": ["typescript", "conventions", "skills"]
+}

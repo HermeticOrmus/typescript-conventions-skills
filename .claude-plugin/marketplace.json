@@ -1,0 +1,15 @@
+{
+  "name": "typescript-conventions-skills",
+  "description": "TypeScript conventions for Claude Code, as one plugin with one skill.",
+  "owner": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "plugins": [
+    {
+      "name": "typescript-conventions",
+      "source": "./",
+      "description": "TypeScript conventions as a skill: strict: true, never any, discriminated unions, Result types over throw, satisfies over as, as const over enum."
+    }
+  ]
+}
