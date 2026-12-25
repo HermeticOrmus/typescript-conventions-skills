@@ -19,6 +19,8 @@
 
 > **A single `CLAUDE.md` for TypeScript conventions. `strict: true` always, never `any`, discriminated unions over optional fields, Result types over throw, `satisfies` over `as`. Drop into any TS project.**
 
+Install it in one line: see [Install](#install).
+
 ## What it covers
 
 | Layer | Rule |
@@ -34,15 +36,42 @@ Full content: [`CLAUDE.md`](CLAUDE.md). Code-level before/after: [`EXAMPLES.md`]
 
 ## Install
 
-### As a project CLAUDE.md
+### One line, as a Claude Code plugin
+
+```bash
+claude plugin install typescript-conventions --marketplace HermeticOrmus/typescript-conventions-skills
+```
+
+This adds the repo as a marketplace and installs its one plugin, `typescript-conventions`. The plugin carries one skill, [`skills/typescript-conventions/`](skills/typescript-conventions/). To check it:
+
+```bash
+claude plugin details typescript-conventions
+```
+
+The component inventory reads `Skills (1)  typescript-conventions`. Tested with Claude Code 2.1.358.
+
+The same install in two steps:
+
+```bash
+claude plugin marketplace add HermeticOrmus/typescript-conventions-skills
+claude plugin install typescript-conventions@typescript-conventions-skills
+```
+
+### Manual copy (fallback)
+
+As a Claude Code skill for your user:
+
+```bash
+git clone https://github.com/HermeticOrmus/typescript-conventions-skills
+mkdir -p ~/.claude/skills
+cp -r typescript-conventions-skills/skills/typescript-conventions ~/.claude/skills/
+```
+
+As a project CLAUDE.md:
 
 ```bash
 curl -o CLAUDE.md https://raw.githubusercontent.com/HermeticOrmus/typescript-conventions-skills/main/CLAUDE.md
 ```
-
-### As a Claude Code skill
-
-The same content as an installable skill: [`skills/typescript-conventions/`](skills/typescript-conventions/).
 
 ### In Cursor
 
